@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Validasi Jadwal | RuangKampus</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="index.html">RuangKampus</a>
+    <nav><a href="index.html">Beranda</a><a href="booking.html">Peminjaman</a></nav>
+  </header>
+
+  <main class="container content-page">
+    <p class="eyebrow">DEVELOPER C · FEATURE/SCHEDULE-VALIDATION</p>
+    <h1>Informasi Validasi Jadwal</h1>
+    <p class="muted">Halaman ini menunjukkan contoh tampilan informasi jadwal. Pengecekan bentrok sebenarnya membutuhkan data peminjaman yang tersimpan dan proses backend.</p>
+
+    <section class="panel">
+      <h2>Contoh jadwal ruang</h2>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Ruangan</th><th>Tanggal</th><th>Waktu</th><th>Status contoh</th></tr></thead>
+          <tbody>
+            <tr><td>Aula</td><td>10 Desember 2026</td><td>09.00–11.00</td><td><span class="status booked">Terpakai</span></td></tr>
+            <tr><td>Lab Komputer</td><td>10 Desember 2026</td><td>13.00–15.00</td><td><span class="status available">Tersedia</span></td></tr>
+            <tr><td>Ruang Kelas</td><td>11 Desember 2026</td><td>08.00–10.00</td><td><span class="status available">Tersedia</span></td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="panel">
+      <h2>Prinsip pemeriksaan jadwal</h2>
+      <ol>
+        <li>Pengguna memilih ruangan, tanggal, dan waktu.</li>
+        <li>Sistem membandingkan pilihan dengan data peminjaman yang sudah ada.</li>
+        <li>Jika waktu bertabrakan, pengajuan harus ditolak atau pengguna diminta memilih waktu lain.</li>
+        <li>Jika tidak bertabrakan, pengajuan dapat diteruskan.</li>
+      </ol>
+    </section>
+
+    <p class="notice">Status pada tabel di atas merupakan data ilustrasi, bukan hasil pemeriksaan otomatis.</p>
+    <a class="button" href="booking.html">Buka Form Peminjaman</a>
+  </main>
+  <footer>© 2026 RuangKampus</footer>
+</body>
+</html>
